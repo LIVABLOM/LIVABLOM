@@ -45,22 +45,9 @@ permalink: /mentions
           </a>
         </p>
 
-        <p>Téléphone : [à compléter]</p>
+        <p>Téléphone : [0649831838]</p>
 
-        <p>Directeur de la publication : [à compléter]</p>
-
-      </div>
-
-      <h3 class="text-xl font-semibold mt-8 mb-4">
-        Hébergement du site
-      </h3>
-
-      <div class="text-gray-300 space-y-2">
-        <p>Hébergeur : [à compléter]</p>
-        <p>Adresse : [à compléter]</p>
-        <p>Téléphone : [à compléter]</p>
-      </div>
-
+      
     </section>
 
     <!-- REGLEMENT INTERIEUR -->
