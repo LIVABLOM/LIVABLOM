@@ -27,11 +27,44 @@ permalink: /prestations-blom
   <li>✔ Nuit sur place – détente sans contrainte horaire</li>
 </ul>
 
-      <div class="text-center text-xl font-semibold space-y-1 mt-6">
-        <p>Lundi au jeudi : <strong>150 €</strong></p>
-        <p>Vendredi & samedi : <strong>175 €</strong></p>
-        <p>Dimanche : <strong>175 €</strong></p>
-      </div>
+      
+<!-- TARIFS VARIABLES -->
+<div class="mt-10 border-t border-gray-700 pt-10 text-center">
+
+  <h3 class="text-2xl font-bold text-yellow-400 mb-5">
+    Tarifs variables selon les dates et disponibilités
+  </h3>
+
+  <p class="text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed mb-6">
+    Offrez-vous une parenthèse romantique à deux dans notre
+    suite entièrement privative, avec jacuzzi intérieur,
+    salle de massage, lit king size et petit-déjeuner inclus.
+  </p>
+
+  <p class="text-base text-gray-400 max-w-2xl mx-auto leading-relaxed mb-8">
+    Nos tarifs s'adaptent aux jours de la semaine, aux week-ends,
+    aux vacances et aux périodes particulières.
+  </p>
+
+  <div class="bg-black/50 border border-yellow-400/30 rounded-xl p-6 max-w-xl mx-auto">
+
+    <p class="text-lg font-semibold text-white mb-3">
+      Consultez les disponibilités et choisissez vos dates
+    </p>
+
+    <p class="text-gray-300 leading-relaxed">
+      Le tarif total de votre séjour vous sera communiqué
+      avant toute confirmation de réservation.
+    </p>
+
+  </div>
+
+  <p class="text-sm text-gray-400 mt-6">
+    ✨ Une expérience entièrement privative, pensée pour deux.
+  </p>
+
+</div>
+
 
       <p class="text-center text-gray-300 mt-4">
         ⭐ L’expérience BLŌM la plus complète et la plus immersive.
@@ -50,7 +83,7 @@ permalink: /prestations-blom
       <div class="grid md:grid-cols-1 gap-8 text-center text-lg">
 
         <div class="bg-black rounded-xl p-6 border border-gray-800">
-          <h3 class="font-semibold mb-2">Journée bien-être – 3 heures</h3>
+          <h3 class="font-semibold mb-2">Parenthèse bien-être – 3 heures</h3>
           <p class="text-xl font-bold">109 €</p>
           <p class="text-sm text-gray-400 mt-2">
             Disponible du lundi au jeudi<br>
