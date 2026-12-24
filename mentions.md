@@ -1,4 +1,4 @@
----
+e---
 layout: default
 title: Mentions légales & CGV
 permalink: /mentions
